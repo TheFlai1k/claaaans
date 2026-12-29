@@ -1,0 +1,7 @@
+name: Clans
+version: '1.0'
+main: clans.ClanPlugin
+api-version: '1.21'
+commands:
+  clan: { description: Кланы }
+  c: { description: Клановый чат }
